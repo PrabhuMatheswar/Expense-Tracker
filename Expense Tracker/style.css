@@ -1,0 +1,85 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  padding: 50px;
+}
+
+.container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  width: 400px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+h1, h2, h3 {
+  text-align: center;
+}
+
+.balance {
+  margin: 20px 0;
+}
+
+.income-expense {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+}
+
+.income-expense div {
+  text-align: center;
+}
+
+#transaction-form {
+  display: flex;
+  flex-direction: column;
+}
+
+#transaction-form input {
+  margin: 5px 0;
+  padding: 10px;
+  font-size: 16px;
+}
+
+#transaction-form button {
+  padding: 10px;
+  background-color: #3b40ca;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+#list {
+  list-style-type: none;
+  padding: 0;
+}
+
+#list li {
+  display: flex;
+  justify-content: space-between;
+  background: #f1f1f1;
+  padding: 10px;
+  margin: 5px 0;
+  border-right: 5px solid;
+}
+
+#list li.plus {
+  border-color: #2ecc71;
+}
+
+#list li.minus {
+  border-color: #e74c3c;
+}
+
+.delete-btn {
+  background: #e74c3c;
+  border: none;
+  color: white;
+  cursor: pointer;
+  padding: 2px 5px;
+  font-size: 12px;
+}
